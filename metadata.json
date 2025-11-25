@@ -1,0 +1,7 @@
+{
+  "name": "ChronoSnap: Time Travel Booth",
+  "description": "A time-travel photo booth that transports you to historical eras using Gemini 2.5 Flash Image technology.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
